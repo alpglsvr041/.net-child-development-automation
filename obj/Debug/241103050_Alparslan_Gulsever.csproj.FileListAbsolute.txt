@@ -1,0 +1,17 @@
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\bin\Debug\241103050_Alparslan_Gulsever.exe.config
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\bin\Debug\241103050_Alparslan_Gulsever.exe
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\bin\Debug\241103050_Alparslan_Gulsever.pdb
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\241103050_Alparslan_Gulsever.csproj.AssemblyReference.cache
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\_241103050_Alparslan_Gulsever.Form1.resources
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\_241103050_Alparslan_Gulsever.Properties.Resources.resources
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\241103050_Alparslan_Gulsever.csproj.GenerateResource.cache
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\241103050_Alparslan_Gulsever.csproj.CoreCompileInputs.cache
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\241103050_Alparslan_Gulsever.exe
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\241103050_Alparslan_Gulsever.pdb
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\_241103050_Alparslan_Gulsever.CocukBilgiForm.resources
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\_241103050_Alparslan_Gulsever.CocukEkleForm.resources
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\_241103050_Alparslan_Gulsever.DanismanBilgi.resources
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\_241103050_Alparslan_Gulsever.EbeveynBilgiForm.resources
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\_241103050_Alparslan_Gulsever.EbeveynEkleForm.resources
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\_241103050_Alparslan_Gulsever.EgitimPlanlamaForm.resources
+C:\Users\Alparslan Gülsever\source\repos\241103050_Alparslan_Gulsever\obj\Debug\_241103050_Alparslan_Gulsever.EtkinlikPlanlamaForm.resources
